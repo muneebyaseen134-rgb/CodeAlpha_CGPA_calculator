@@ -35,7 +35,7 @@ public:
         else if (grade >= 3.0) return "B+";
         else if (grade >= 2.7) return "C";
         else if (grade >= 2.3) return "C-";
-        else if (grade >= 2.3) return "D";
+        else if (grade >= 2.0) return "D";
         else if (grade >= 1.0) return "E";
         else return "F";
     }
